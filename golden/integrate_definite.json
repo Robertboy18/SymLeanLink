@@ -1,0 +1,20 @@
+{
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "conditions": null,
+ "kind": "definite integral",
+ "name": "claim",
+ "reason": null,
+ "statement": "∫ (x : ℝ) in 0..1, x * Real.exp x = 1",
+ "status": "verified",
+ "symlean": {
+  "command": "#cas [integrate x in [0, 1]] (x * Real.exp x)",
+  "output": "1"
+ },
+ "tactic": "cas",
+ "theorem": "claim",
+ "witness": null
+}

@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "(-1) ^ (1 / 3 : ℝ) has no real value in Mathematica: -1 is outside the nonnegative numbers, and the exponent is not an integer",
+ "status": "unsupported"
+}

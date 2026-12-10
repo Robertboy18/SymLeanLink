@@ -1,0 +1,21 @@
+{
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "conditions": "x^2 - 1 ≠ 0",
+ "kind": "simplification",
+ "name": "claim",
+ "reason": null,
+ "statement": "∀ (x : ℝ), x * x + -1 ≠ 0 → (x ^ 4 - 1) / (x ^ 2 - 1) = 1 + x ^ 2",
+ "status": "verified",
+ "symlean": {
+  "command": "#cas [simplify] ((x ^ 4 - 1) / (x ^ 2 - 1))",
+  "conditions": "x^2 - 1 ≠ 0",
+  "output": "x^2 + 1"
+ },
+ "tactic": "cas",
+ "theorem": "claim",
+ "witness": "x ∈ [2, 2049/1024]"
+}

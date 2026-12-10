@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "Real.arcsin 2 has no real value in Mathematica: 2 is outside [-1, 1]",
+ "status": "unsupported"
+}

@@ -1,0 +1,13 @@
+{
+ "conditions": null,
+ "kind": "simplification",
+ "name": "claim",
+ "reason": "SymLean did not prove the statement: cas could not prove this arithmetic relation. The statement may be false, or it may lie outside the supported normalization and arithmetic fragment",
+ "statement": "7 / 2 = 3",
+ "status": "refused",
+ "symlean": {
+  "command": "#cas [simplify] (7 / 2)",
+  "output": "7/2"
+ },
+ "witness": null
+}

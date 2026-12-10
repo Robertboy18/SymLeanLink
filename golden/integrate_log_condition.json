@@ -1,0 +1,21 @@
+{
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "conditions": "x ≠ 0",
+ "kind": "antiderivative",
+ "name": "claim",
+ "reason": null,
+ "statement": "∀ (a b : ℝ), (∀ x ∈ Set.uIcc a b, x ≠ 0) → ∫ (x : ℝ) in a..b, 1 / x = Real.log b - Real.log a",
+ "status": "verified",
+ "symlean": {
+  "command": "#cas [integrate x] (1 / x)",
+  "conditions": "x ≠ 0",
+  "output": "log(x)"
+ },
+ "tactic": "(intro a b h; cas [integrate primitive := fun x : ℝ ↦ Real.log x using h])",
+ "theorem": "claim",
+ "witness": "x ∈ [1, 1025/1024]"
+}

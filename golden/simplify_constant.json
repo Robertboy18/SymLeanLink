@@ -1,0 +1,20 @@
+{
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "conditions": null,
+ "kind": "simplification",
+ "name": "claim",
+ "reason": null,
+ "statement": "5 / 6 = 5 / 6",
+ "status": "verified",
+ "symlean": {
+  "command": "#cas [simplify] (5 / 6)",
+  "output": "5/6"
+ },
+ "tactic": "cas",
+ "theorem": "claim",
+ "witness": null
+}

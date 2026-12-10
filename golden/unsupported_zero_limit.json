@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "1/(sin(x)^2 + cos(x)^2 - 1) divides by sin(x)^2 + cos(x)^2 - 1, which SymLean's simplifier reduces to 0: the expression is undefined in Mathematica, while Lean's x / 0 is 0",
+ "status": "unsupported"
+}

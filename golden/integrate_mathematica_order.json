@@ -1,0 +1,20 @@
+{
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "conditions": null,
+ "kind": "antiderivative",
+ "name": "claim",
+ "reason": null,
+ "statement": "∀ (a b : ℝ), ∫ (x : ℝ) in a..b, x * Real.exp x = Real.exp b * (-1 + b) - Real.exp a * (-1 + a)",
+ "status": "verified",
+ "symlean": {
+  "command": "#cas [integrate x] (x * Real.exp x)",
+  "output": "exp(x)*(x - 1)"
+ },
+ "tactic": "(intro a b; cas [integrate primitive := fun x : ℝ ↦ Real.exp x * (-1 + x)])",
+ "theorem": "claim",
+ "witness": null
+}

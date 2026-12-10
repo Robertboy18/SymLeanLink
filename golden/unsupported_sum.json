@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "SymLeanCheck takes Integrate[f, x], Integrate[f, {x, a, b}], Simplify[f], FullSimplify[f] and Limit[f, x -> a], not Sum[…]",
+ "status": "unsupported"
+}

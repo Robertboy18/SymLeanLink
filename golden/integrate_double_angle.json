@@ -1,0 +1,20 @@
+{
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "conditions": null,
+ "kind": "antiderivative",
+ "name": "claim",
+ "reason": null,
+ "statement": "∀ (a b : ℝ), ∫ (x : ℝ) in a..b, Real.sin x ^ 2 = 1 / 2 * b - 1 / 4 * Real.sin (2 * b) - (1 / 2 * a - 1 / 4 * Real.sin (2 * a))",
+ "status": "verified",
+ "symlean": {
+  "command": "#cas [integrate x] (Real.sin x ^ 2)",
+  "output": "1/2*x - 1/2*sin(x)*cos(x)"
+ },
+ "tactic": "(intro a b; (symlean_expand_angles; cas))",
+ "theorem": "claim",
+ "witness": null
+}

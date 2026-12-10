@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "SymLeanCheck did not run the primitive check: on x ∈ [1, 1025/1024], its interval evaluator shows that the derivative of the answer is not the integrand",
+ "status": "refused"
+}

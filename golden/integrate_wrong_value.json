@@ -1,0 +1,13 @@
+{
+ "conditions": null,
+ "kind": "definite integral",
+ "name": "claim",
+ "reason": "SymLean did not prove the statement: cas found a checked antiderivative, but it does not match the stated primitive or integral value. Run `#cas [integrate x] expression` with the intended integration variable to inspect the computed primitive, then compare it with the function or endpoint difference in this goal.",
+ "statement": "∫ (x : ℝ) in 0..1, x * Real.exp x = 2",
+ "status": "refused",
+ "symlean": {
+  "command": "#cas [integrate x in [0, 1]] (x * Real.exp x)",
+  "output": "1"
+ },
+ "witness": null
+}

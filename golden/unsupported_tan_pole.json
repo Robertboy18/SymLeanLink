@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "sin(pi/2)/cos(pi/2) divides by cos(pi/2), a constant that SymLean's interval evaluator does not show to be nonzero; where it is 0, the expression is undefined in Mathematica, while Lean's x / 0 is 0",
+ "status": "unsupported"
+}

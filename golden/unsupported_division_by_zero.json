@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "1/0 divides by 0: the expression is undefined in Mathematica, while Lean's x / 0 is 0",
+ "status": "unsupported"
+}

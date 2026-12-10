@@ -1,0 +1,5 @@
+{
+ "name": "claim",
+ "reason": "x/(x - x) divides by x - x, which SymLean's simplifier reduces to 0: the expression is undefined in Mathematica, while Lean's x / 0 is 0",
+ "status": "unsupported"
+}

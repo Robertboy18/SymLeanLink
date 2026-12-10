@@ -1,0 +1,20 @@
+{
+ "axioms": [
+  "propext",
+  "Classical.choice",
+  "Quot.sound"
+ ],
+ "conditions": null,
+ "kind": "limit",
+ "name": "claim",
+ "reason": null,
+ "statement": "Filter.Tendsto (fun x => x * Real.exp (-x)) Filter.atTop (nhds 0)",
+ "status": "verified",
+ "symlean": {
+  "command": "#cas [limit x → ∞] (x * Real.exp (-x))",
+  "output": "0"
+ },
+ "tactic": "cas",
+ "theorem": "claim",
+ "witness": null
+}
